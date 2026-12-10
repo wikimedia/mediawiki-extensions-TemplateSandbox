@@ -2,13 +2,42 @@
 	"@metadata": {
 		"authors": [
 			"Candalua",
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
 	"templatesandbox": "Pagina de prova par i modèi",
+	"templatesandbox-desc": "[[Special:TemplateSandbox|Mostra na pàjina]] transcludendo modełi da na àrea de prova",
 	"templatesandbox-suffix": "pajina de łe proe",
+	"templatesandbox-legend": "Àrea de prova dei modełi",
+	"templatesandbox-text": "Te połi sieltar un insième de modełi salvà inte ła to àrea de prova, doparando un prefiso adato par l’àrea de prova.\nPar exenpio, se te vołi védar l’anteprima de na version de {{ns:Template}}:Test che te ga salvà cofà «{{ns:User}}:Foo/{{int:templatesandbox-suffix}}/{{ns:Template}}:Test», dòpara «{{ns:User}}:Foo/{{int:templatesandbox-suffix}}» cofà prefiso.",
+	"templatesandbox-prefix-label": "Prefiso de l’àrea de prova:",
+	"templatesandbox-page-label": "Mostra ła pàjina:",
+	"templatesandbox-revid-label": "Mostra ła revixion:",
+	"templatesandbox-text-label": "Mostra el wikitesto:",
+	"templatesandbox-submit": "Varda",
+	"templatesandbox-title-output": "Àrea de prova dei modełi: $1",
 	"templatesandbox-editform-legend": "Anteprima de na pàjina co sto modeło",
 	"templatesandbox-editform-page-label": "Nome de ła voxe",
 	"templatesandbox-editform-view-label": "Varda ła vista prèvia",
-	"templatesandbox-editform-need-title": "Par védar ła vista prèvia de na voxe, te ga da scrìvar el titoło de na voxe!"
+	"templatesandbox-preview": "Anteprima de $2",
+	"templatesandbox-invalid-title": "El tìtoło che te ga speçifegà no’l xe vàłido.",
+	"templatesandbox-cannot-view-title": "No te si autorixà a vardar ła pàjina co’l tìtoło che te ga speçifegà.",
+	"templatesandbox-title-not-exists": "El tìtoło che te ga speçifegà no’l existe.",
+	"templatesandbox-revision-not-exists": "Ła revixion che te ga speçifegà no ła existe.",
+	"templatesandbox-revision-no-content": "Ła revixion che te ga speçifegà no ła ga contenuto o no te ga el permiso par vardarła.",
+	"templatesandbox-invalid-prefix": "El prefiso de l’àrea de prova che te ga speçifegà no’l xe vàłido.",
+	"templatesandbox-prefix-not-local": "El prefiso de l’àrea de prova che te ga speçifegà no’l xe łocałe.",
+	"templatesandbox-page-or-revid": "Te ghe da inserìr el tìtoło de na pàjina o l’ID de na revixion.",
+	"templatesandbox-fail-post": "<em>I dati de sesion i xe ndà persi. L’anteprima ła xe sconta par precausion contro i atachi JavaScript.</em>\n\n<strong>Se te jeri drio védar na anteprima łejìtema, prova da novo.</strong>\nSe ancora no’l funsiona, [[Special:UserLogout|fa l’ussida]] e torna a entrar.",
+	"templatesandbox-fail-post-anon": "<em>No te ga fato l’aceso. L’anteprima ła xe sconta par precausion contro i atachi JavaScript.</em>\n\n<strong>Se te jeri drio védar na anteprima łejìtema, [[Special:UserLogin|fa l’aceso]] e prova da novo.</strong>",
+	"templatesandbox-anon-limited-preview": "L’anteprima dei canbi a JavaScript e CSS ła xe desativà se no te ga fato l’aceso. Par védarła, [[Special:UserLogin|fa l’aceso]] e prova da novo.",
+	"templatesandbox-js-css-limited-preview": "L’anteprima dei canbi a JavaScript e CSS ła xe desativà par i prefisi de àrea de prova che no i xe de l’utensa corente.",
+	"templatesandbox-editform-need-template": "Par védar l’anteprima de n’altra pàjina co sto modeło, bisogna speçifegar el nome de un modeło.",
+	"templatesandbox-editform-need-title": "Par védar ła vista prèvia de na voxe, te ga da scrìvar el titoło de na voxe!",
+	"templatesandbox-editform-invalid-template": "El nome de’l modeło che te ga speçifegà no’l xe vàłido.",
+	"templatesandbox-editform-invalid-title": "El tìtoło che te ga speçifegà par l’anteprima no’l xe vàłido.",
+	"templatesandbox-editform-cannot-view-title": "No te si autorixà a vardar ła pàjina che te ga speçifegà par l’anteprima.",
+	"templatesandbox-editform-title-not-exists": "El tìtoło che te ga speçifegà par l’anteprima no’l existe.",
+	"templatesandbox-failed-replace-section": "No se ga podesto sostituir ła sesion de ła pàjina esistente."
 }

@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"templatesandbox-apihelp-prefix": "Prefiso de l’àrea de prova dei modełi, cofà in [[Special:TemplateSandbox]].",
+	"templatesandbox-apihelp-title": "Ełàbora ła pàjina doparando <var>$1templatesandboxtext</var> invese de’l contenuto de ła pàjina indicà cua.",
+	"templatesandbox-apihelp-text": "Ełàbora ła pàjina doparando sto contenuto invese de ła pàjina indicà da <var>$1templatesandboxtitle</var>.",
+	"templatesandbox-apihelp-contentmodel": "Modeło de’l contenuto de <var>$1templatesandboxtext</var>.",
+	"templatesandbox-apihelp-contentformat": "Formato de’l contenuto de <var>$1templatesandboxtext</var>.",
+	"templatesandbox-apierror-titleandtext": "I paràmetri <var>$1templatesandboxtitle</var> e <var>$1templatesandboxtext</var> i ga da èsar speçifegà tuti do o omesi tuti do."
+}
