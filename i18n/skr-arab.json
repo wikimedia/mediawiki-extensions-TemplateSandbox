@@ -1,0 +1,43 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"templatesandbox": "سانچہ سینڈ باکس",
+	"templatesandbox-desc": "سینڈ باکس توں سانچے شامل کر تے [[Special:TemplateSandbox|صفحہ پیش کریندا ہے]]",
+	"templatesandbox-suffix": "سینڈ باکس",
+	"templatesandbox-legend": "سانچہ سینڈ باکس",
+	"templatesandbox-text": "تساں مناسب سینڈ باکس اڳیت ورت تے اپݨی سینڈ باکس تھاں وچ محفوظ سانچیاں دا سیٹ چݨ سڳدے ہو۔",
+	"templatesandbox-prefix-label": "سینڈ باکس اڳیت:",
+	"templatesandbox-page-label": "صفحہ پیش کرو:",
+	"templatesandbox-revid-label": "نظر ثانی پیش کرو:",
+	"templatesandbox-text-label": "وکی متن پیش کرو:",
+	"templatesandbox-submit": "ݙیکھو",
+	"templatesandbox-title-output": "سانچہ سینڈ باکس: $1",
+	"templatesandbox-editform-legend": "ایں سانچے نال صفحے دی پیش منظر ݙیکھو",
+	"templatesandbox-editform-page-label": "صفحے دا عنوان",
+	"templatesandbox-editform-view-label": "پیش منظر ݙکھاؤ",
+	"templatesandbox-preview": "$2 دا پیش منظر",
+	"templatesandbox-previewnote": "<strong>یاد رکھو جو ایہہ صرف [[:$1]] دا پیش منظر ہے۔</strong> تہاݙیاں تبدیلیاں اڄݨ محفوظ نئیں تھیاں!",
+	"templatesandbox-invalid-title": "تساں جیہڑا عنوان متعین کیتا، اوہ غلط ہے۔",
+	"templatesandbox-cannot-view-title": "تہاکوں متعین کیتا عنوان ݙیکھݨ دی اجازت نئیں۔",
+	"templatesandbox-title-not-exists": "تساں جیہڑا عنوان متعین کیتا، اوہ موجود نئیں۔",
+	"templatesandbox-revision-not-exists": "تساں جیہڑی نظر ثانی متعین کیتی، اوہ موجود نئیں۔",
+	"templatesandbox-revision-no-content": "تساں جیہڑی نظر ثانی متعین کیتی، اوندے کول مواد نئیں، یا تہاکوں اونکوں ݙیکھݨ دی اجازت نئیں۔",
+	"templatesandbox-invalid-prefix": "تساں جیہڑا سینڈ باکس اڳیت متعین کیتا، اوہ غلط ہے۔",
+	"templatesandbox-prefix-not-local": "تساں جیہڑا سینڈ باکس اڳیت متعین کیتا، اوہ مقامی نئیں۔",
+	"templatesandbox-page-or-revid": "تہاکوں یا تاں صفحے دا عنوان یا نظر ثانی ID نمبر لکھݨا ہوسی۔",
+	"templatesandbox-fail-post": "<em>سیشن ڈیٹا دے نقصان پاروں، JavaScript حملیاں دے خلاف احتیاط دے طور تے پیش منظر لکایا ڳیا ہے۔</em>\n\n<strong>اگر ایہہ جائز پیش منظر دی کوشش ہے، تاں مہربانی کر تے ول کوشش کرو۔</strong> اگر اڄݨ وی کم نئیں کریندا، [[Special:UserLogout|لاگ آؤٹ کرݨ]] تے ول لاگ ان کرݨ دی کوشش کرو۔",
+	"templatesandbox-fail-post-anon": "<em>کیوں جو تساں لاگ ان کائنی، پیش منظر JavaScript حملیاں دے خلاف احتیاط دے طور تے لکایا ڳیا ہے۔</em>\n\n<strong>اگر ایہہ جائز پیش منظر دی کوشش ہے، تاں مہربانی کر تے [[Special:UserLogin|لاگ ان کرو]] تے ول کوشش کرو۔</strong>",
+	"templatesandbox-anon-limited-preview": "JavaScript تے CSS تبدیلیاں دا پیش منظر لاگ ان نہ ہووݨ تے غیر فعال ہے۔ اگر تہاکوں ایجھیاں تبدیلیاں دا پیش منظر ݙیکھݨا ہے، تاں مہربانی کر تے [[Special:UserLogin|لاگ ان کرو]] تے ول کوشش کرو۔",
+	"templatesandbox-js-css-limited-preview": "موجودہ ورتݨ آلے نال تعلق نہ رکھݨ آلے سینڈ باکس اڳیتاں کیتے JavaScript تے CSS تبدیلیاں دا پیش منظر غیر فعال ہے۔",
+	"templatesandbox-editform-need-template": "ایں سانچے نال ٻئے صفحے دا پیش منظر ݙیکھݨ کیتے، سانچے دا ناں متعین کرݨا ہوسی۔",
+	"templatesandbox-editform-need-title": "ایں سانچے نال ٻئے صفحے دا پیش منظر ݙیکھݨ کیتے، صفحے دا عنوان متعین کرݨا ہوسی۔",
+	"templatesandbox-editform-invalid-template": "تساں جیہڑے سانچے دا ناں متعین کیتا، اوہ غلط ہے۔",
+	"templatesandbox-editform-invalid-title": "تساں پیش منظر کیتے جیہڑا عنوان متعین کیتا، اوہ غلط ہے۔",
+	"templatesandbox-editform-cannot-view-title": "تہاکوں پیش منظر کیتے متعین کیتا عنوان ݙیکھݨ دی اجازت نئیں۔",
+	"templatesandbox-editform-title-not-exists": "تساں پیش منظر کیتے جیہڑا عنوان متعین کیتا، اوہ موجود نئیں۔",
+	"templatesandbox-failed-replace-section": "موجود صفحے دا حصہ بدلݨ ناکام تھی ڳیا۔",
+	"templatesandbox-template-not-used": "سانچہ متعین کیتے صفحے تے ورتیا نئیں ڳیا۔"
+}
