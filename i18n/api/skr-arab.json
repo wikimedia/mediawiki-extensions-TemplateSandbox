@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"templatesandbox-apihelp-prefix": "سانچہ سینڈ باکس سابقہ، جیویں [[Special:TemplateSandbox]] نال۔",
+	"templatesandbox-apihelp-title": "صفحے کُوں اتھاں ناں ݙتے گئے صفحے دے مواد دی جاہ تے <var>$1templatesandboxtext</var> ورت تے پارس کرو۔",
+	"templatesandbox-apihelp-text": "صفحے کُوں <var>$1templatesandboxtitle</var> نال ناں ݙتے گئے صفحے دی جاہ تے ایہ صفحہ مواد ورت تے پارس کرو۔",
+	"templatesandbox-apihelp-contentmodel": "<var>$1templatesandboxtext</var> دا مواد ماڈل۔",
+	"templatesandbox-apihelp-contentformat": "<var>$1templatesandboxtext</var> دا مواد فارمیٹ۔",
+	"templatesandbox-apierror-titleandtext": "پیرامیٹر <var>$1templatesandboxtitle</var> اتے <var>$1templatesandboxtext</var> ݙوہیں متعین ہووݨے چاہیدن۔"
+}
