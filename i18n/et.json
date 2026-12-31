@@ -31,5 +31,6 @@
 	"templatesandbox-editform-need-title": "Et näha teise lehekülje eelvaadet selle malliga, tuleb määrata lehekülje pealkiri.",
 	"templatesandbox-editform-invalid-template": "Malli nimi, mille määrasid, on vigane.",
 	"templatesandbox-editform-invalid-title": "Eelvaatuse jaoks määratud pealkiri on vigane.",
-	"templatesandbox-editform-title-not-exists": "Eelvaatuse jaoks määratud pealkirja pole."
+	"templatesandbox-editform-title-not-exists": "Eelvaatuse jaoks määratud pealkirja pole.",
+	"templatesandbox-template-not-used": "Malli ei kasutatud ette antud leheküljel."
 }
